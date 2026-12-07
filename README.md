@@ -1,4 +1,5 @@
 # 🐾 We Care Your Pet
+🔗 *Projeto online:* [Clique aqui para aceder](https://betoscarpin1dev.github.io/we-care-your-pet/)
 
 Landing page responsiva desenvolvida com abordagem **Mobile First**, aplicando HTML5 semântico e CSS3 com Media Queries para adaptação entre dispositivos móveis, tablets e computadores.
 
